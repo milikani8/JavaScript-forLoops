@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      /*Categorize Numbers  
+From 1 to N, print:
+"Small" if number < 10
+"Medium" if number is between 10 and 50
+"Large" if number > 50.
+
+     */
+
+      let N = 167822865219482;
+      let d = 2;
+      let count = 0;
+
+      for (; N > 0; N = parseInt(N / 10)) {
+        let digit = N % 10;
+
+        if (digit === d) {
+          count++;
+        }
+      }
+
+      console.log("Frequency =", count);
+    </script>
+  </body>
+</html>

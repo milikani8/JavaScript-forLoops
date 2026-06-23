@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      /*Count Digits Greater Than 5  
+Count how many digits in a number N are greater than 5.
+*/
+
+      num = prompt("Enter a number");
+      n = parseInt(num);
+      let count = 0;
+
+      for (; n > 0; n = parseInt(n / 10)) {
+        let digit = n % 10;
+
+        if (digit > 5) {
+          count++;
+        }
+      }
+
+      console.log("Number of digits greater than 5 =", count);
+    </script>
+  </body>
+</html>
+
+     
+
+      

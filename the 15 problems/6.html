@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      /*Fizz Buzz variant:
+-"Fizz" if divisible by 3
+-"Buzz" if divisible by 5
+-"FizzBuzz" if divisible by both
+-The number otherwise.*/
+
+      num = prompt("Enter a number");
+      n = parseInt(num);
+
+      for (let i = 1; i <= n; i++) {
+        if (i % 3 == 0 && i % 5 == 0) {
+          x = "FizzBuzz";
+        } else if (i % 3 == 0) {
+          x = "Fizz";
+        } else if (i % 5 == 0) {
+          x = "Buzz";
+        } else {
+          x = i;
+        }
+      }
+      console.log(x);
+    </script>
+  </body>
+</html>

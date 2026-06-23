@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      /*Largest Digit in a Number  
+Given a number N, find the largest digit using a loop and if.*/
+
+      num = prompt("Enter a number");
+      n = parseInt(num);
+      let largest = 0;
+
+      for (; n > 0; n = parseInt(n / 10)) {
+        let digit = n % 10;
+
+        if (digit > largest) {
+          largest = digit;
+        }
+      }
+
+      console.log("Largest digit =", largest);
+    </script>
+  </body>
+</html>

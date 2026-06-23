@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      /*Check Binary Digits  
+Given a number N, check if all digits are either 0 or 1 (binary number check).
+
+*/
+
+      num = prompt("Enter a number");
+      n = parseInt(num);
+      let isBinary = true;
+
+      for (; n > 0; n = parseInt(n / 10)) {
+        let digit = n % 10;
+
+        if (digit !== 0 && digit !== 1) {
+          isBinary = false;
+        }
+      }
+
+      if (isBinary) {
+        console.log("Binary Number");
+      } else {
+        console.log("Not a Binary Number");
+      }
+    </script>
+  </body>
+</html>

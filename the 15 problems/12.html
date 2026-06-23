@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      /*Sum of Digits at Odd Positions  
+Find the sum of digits at odd positions in a number.
+
+   */
+
+      num = prompt("Enter a number");
+      n = parseInt(num);
+      let sum = 0;
+      let position = 1;
+
+      for (; n > 0; n = parseInt(n / 10)) {
+        let digit = n % 10;
+
+        if (position % 2 !== 0) {
+          sum += digit;
+        }
+        position++;
+      }
+
+      console.log("Sum of digits at odd positions =", sum);
+    </script> 
+          
+  </body>
+</html>

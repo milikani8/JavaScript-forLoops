@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      /*Smallest Digit in a Number  
+Find the smallest digit in a number N.
+*/
+
+      num = prompt("Enter a number");
+      n = parseInt(num);
+      let smallest = 9;
+     
+
+      for (; n > 0; n = parseInt(n / 10)) {
+        let digit = n % 10;
+
+        if (digit < smallest) {
+          smallest = digit;
+        }
+      }
+
+      console.log("Smallest digit =", smallest);
+    </script>
+  </body>
+</html>
